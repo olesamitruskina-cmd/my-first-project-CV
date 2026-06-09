@@ -1,3 +1,3 @@
-# my-first-project-CV
+# my-first-project
 Добрый день!
 хорошего дня
